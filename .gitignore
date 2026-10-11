@@ -5,3 +5,5 @@ node_modules
 .vercel
 .turbo
 drizzle/meta
+*.tsbuildinfo
+.env*.local
